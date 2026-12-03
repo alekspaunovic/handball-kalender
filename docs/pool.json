@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T01:57:05.025094+00:00",
+  "generated": "2026-12-03T06:52:56.013414+00:00",
   "teams": [
     {
       "key": "m2",
@@ -2878,12 +2878,12 @@
       "team_key": "m2",
       "own_team": true,
       "type": "training",
-      "summary": "Training 2. Herren",
+      "summary": "ABGESAGT Training 2. Herren",
       "dtstart": "2026-12-02T20:20:00+01:00",
       "dtend": "2026-12-02T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
+      "cancelled": true
     },
     {
       "uid": "tbw-mc-training-80326376",
@@ -3073,7 +3073,7 @@
       "team_key": "m3",
       "own_team": true,
       "type": "training",
-      "summary": "Training 3. Herren",
+      "summary": "3. Herren: Training + Weihnachtsfeier",
       "dtstart": "2026-12-11T20:30:00+01:00",
       "dtend": "2026-12-11T22:00:00+01:00",
       "all_day": false,
@@ -3367,6 +3367,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840466",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2026-12-22T20:20:00+01:00",
+      "dtend": "2026-12-22T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326320",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3445,6 +3458,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840533",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-05T20:20:00+01:00",
+      "dtend": "2027-01-05T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326322",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3453,6 +3479,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-01-06T17:45:00+01:00",
       "dtend": "2027-01-06T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840565",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-06T20:20:00+01:00",
+      "dtend": "2027-01-06T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3536,6 +3575,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840534",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-12T20:20:00+01:00",
+      "dtend": "2027-01-12T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326323",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3544,6 +3596,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-01-13T17:45:00+01:00",
       "dtend": "2027-01-13T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840566",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-13T20:20:00+01:00",
+      "dtend": "2027-01-13T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3588,6 +3653,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840535",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-19T20:20:00+01:00",
+      "dtend": "2027-01-19T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326324",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3596,6 +3674,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-01-20T17:45:00+01:00",
       "dtend": "2027-01-20T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840567",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-20T20:20:00+01:00",
+      "dtend": "2027-01-20T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3705,6 +3796,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840536",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-26T20:20:00+01:00",
+      "dtend": "2027-01-26T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326325",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3713,6 +3817,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-01-27T17:45:00+01:00",
       "dtend": "2027-01-27T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840568",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-01-27T20:20:00+01:00",
+      "dtend": "2027-01-27T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3822,6 +3939,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840537",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-02T20:20:00+01:00",
+      "dtend": "2027-02-02T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326326",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3830,6 +3960,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-02-03T17:45:00+01:00",
       "dtend": "2027-02-03T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840569",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-03T20:20:00+01:00",
+      "dtend": "2027-02-03T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3874,6 +4017,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840538",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-09T20:20:00+01:00",
+      "dtend": "2027-02-09T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326327",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3882,6 +4038,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-02-10T17:45:00+01:00",
       "dtend": "2027-02-10T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840570",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-10T20:20:00+01:00",
+      "dtend": "2027-02-10T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3991,6 +4160,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840539",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-16T20:20:00+01:00",
+      "dtend": "2027-02-16T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326328",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3999,6 +4181,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-02-17T17:45:00+01:00",
       "dtend": "2027-02-17T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840571",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-17T20:20:00+01:00",
+      "dtend": "2027-02-17T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4108,6 +4303,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840540",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-23T20:20:00+01:00",
+      "dtend": "2027-02-23T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326329",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4116,6 +4324,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-02-24T17:45:00+01:00",
       "dtend": "2027-02-24T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840572",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-02-24T20:20:00+01:00",
+      "dtend": "2027-02-24T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4225,6 +4446,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840541",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-02T20:20:00+01:00",
+      "dtend": "2027-03-02T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326330",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4233,6 +4467,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-03-03T17:45:00+01:00",
       "dtend": "2027-03-03T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840573",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-03T20:20:00+01:00",
+      "dtend": "2027-03-03T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4329,6 +4576,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840542",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-09T20:20:00+01:00",
+      "dtend": "2027-03-09T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326331",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4337,6 +4597,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-03-10T17:45:00+01:00",
       "dtend": "2027-03-10T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840574",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-10T20:20:00+01:00",
+      "dtend": "2027-03-10T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4446,6 +4719,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840543",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-16T20:20:00+01:00",
+      "dtend": "2027-03-16T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326332",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4454,6 +4740,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-03-17T17:45:00+01:00",
       "dtend": "2027-03-17T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840575",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-17T20:20:00+01:00",
+      "dtend": "2027-03-17T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4537,6 +4836,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840544",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-23T20:20:00+01:00",
+      "dtend": "2027-03-23T22:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326333",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4545,6 +4857,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-03-24T17:45:00+01:00",
       "dtend": "2027-03-24T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840576",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-24T20:20:00+01:00",
+      "dtend": "2027-03-24T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4576,6 +4901,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840545",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-30T20:20:00+02:00",
+      "dtend": "2027-03-30T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326334",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4584,6 +4922,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-03-31T17:45:00+02:00",
       "dtend": "2027-03-31T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840577",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-03-31T20:20:00+02:00",
+      "dtend": "2027-03-31T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4654,6 +5005,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840546",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-06T20:20:00+02:00",
+      "dtend": "2027-04-06T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326335",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4662,6 +5026,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-04-07T17:45:00+02:00",
       "dtend": "2027-04-07T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840578",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-07T20:20:00+02:00",
+      "dtend": "2027-04-07T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4719,6 +5096,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840547",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-13T20:20:00+02:00",
+      "dtend": "2027-04-13T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326336",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4727,6 +5117,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-04-14T17:45:00+02:00",
       "dtend": "2027-04-14T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840579",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-14T20:20:00+02:00",
+      "dtend": "2027-04-14T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4797,6 +5200,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840548",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-20T20:20:00+02:00",
+      "dtend": "2027-04-20T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326337",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4805,6 +5221,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-04-21T17:45:00+02:00",
       "dtend": "2027-04-21T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840580",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-21T20:20:00+02:00",
+      "dtend": "2027-04-21T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4862,6 +5291,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840549",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-27T20:20:00+02:00",
+      "dtend": "2027-04-27T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326338",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4870,6 +5312,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-04-28T17:45:00+02:00",
       "dtend": "2027-04-28T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840581",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-04-28T20:20:00+02:00",
+      "dtend": "2027-04-28T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4927,6 +5382,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840550",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-05-04T20:20:00+02:00",
+      "dtend": "2027-05-04T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326339",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4935,6 +5403,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-05-05T17:45:00+02:00",
       "dtend": "2027-05-05T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840582",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-05-05T20:20:00+02:00",
+      "dtend": "2027-05-05T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4992,6 +5473,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m2-training-81840551",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-05-11T20:20:00+02:00",
+      "dtend": "2027-05-11T22:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326340",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -5000,6 +5494,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-05-12T17:45:00+02:00",
       "dtend": "2027-05-12T19:00:00+02:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-m2-training-81840583",
+      "team": "2. Herren",
+      "team_key": "m2",
+      "own_team": true,
+      "type": "training",
+      "summary": "Training 2. Herren",
+      "dtstart": "2027-05-12T20:20:00+02:00",
+      "dtend": "2027-05-12T22:00:00+02:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
