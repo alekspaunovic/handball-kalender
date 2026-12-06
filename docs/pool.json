@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T07:03:15.410410+00:00",
+  "generated": "2026-12-06T20:16:39.822998+00:00",
   "teams": [
     {
       "key": "m2",
@@ -2951,6 +2951,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-a-jugend-spiel-563656",
+      "team": "A-Jugend",
+      "team_key": "a-jugend",
+      "own_team": false,
+      "type": "spiele",
+      "summary": "A-Jugend Auswärts Solinger TB",
+      "dtstart": "2026-12-06",
+      "dtend": "2026-12-07",
+      "all_day": true,
+      "location": "Sg.August-Dicke-Schule, Schützenstrasse 44, 42659 Solingen, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-m2-spiel-380513",
       "team": "2. Herren",
       "team_key": "m2",
@@ -2961,19 +2974,6 @@
       "dtend": "2026-12-06T15:00:00+01:00",
       "all_day": false,
       "location": "Rs.Neuenkamp, Neuenkamper Strasse 55, 42855 Remscheid, Deutschland",
-      "cancelled": false
-    },
-    {
-      "uid": "tbw-a-jugend-spiel-563656",
-      "team": "A-Jugend",
-      "team_key": "a-jugend",
-      "own_team": false,
-      "type": "spiele",
-      "summary": "A-Jugend Auswärts Solinger TB",
-      "dtstart": "2026-12-06T16:00:00+01:00",
-      "dtend": "2026-12-06T17:15:00+01:00",
-      "all_day": false,
-      "location": "Sg.August-Dicke-Schule, Schützenstrasse 44, 42659 Solingen, Deutschland",
       "cancelled": false
     },
     {
