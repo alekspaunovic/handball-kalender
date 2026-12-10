@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T02:47:44.748435+00:00",
+  "generated": "2026-12-10T22:19:44.167775+00:00",
   "teams": [
     {
       "key": "m2",
@@ -3073,9 +3073,9 @@
       "team_key": "m3",
       "own_team": true,
       "type": "training",
-      "summary": "3. Herren: Training + Weihnachtsfeier",
-      "dtstart": "2026-12-11T20:30:00+01:00",
-      "dtend": "2026-12-11T22:00:00+01:00",
+      "summary": "3. Herren: Weihnachtsmarkt Düssel ",
+      "dtstart": "2026-12-11T20:00:00+01:00",
+      "dtend": "2026-12-11T23:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -3133,19 +3133,6 @@
       "cancelled": false
     },
     {
-      "uid": "tbw-m3-spiel-645457",
-      "team": "3. Herren",
-      "team_key": "m3",
-      "own_team": true,
-      "type": "spiele",
-      "summary": "3. Herren Auswärts TV Witzhelden II",
-      "dtstart": "2026-12-13T14:30:00+01:00",
-      "dtend": "2026-12-13T16:00:00+01:00",
-      "all_day": false,
-      "location": "Witzhelden.Am Sportplatz, Am Sportplatz, 42799 Leichlingen, Deutschland",
-      "cancelled": false
-    },
-    {
       "uid": "tbw-mc-spiel-687062",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3156,19 +3143,6 @@
       "dtend": "2026-12-13T16:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
-    },
-    {
-      "uid": "tbw-watch-spiel-622804",
-      "team": "Gemerktes Spiel",
-      "team_key": "watch",
-      "own_team": false,
-      "type": "spiele",
-      "summary": "HSG Velbert/Heiligenhaus - LTV Wuppertal",
-      "dtstart": "2026-12-13T16:00:00+01:00",
-      "dtend": "2026-12-13T17:30:00+01:00",
-      "all_day": false,
-      "location": "Emka Sportzentrum Velbert, Metallstr. ( Zubringer A 44 Kreisverkehr ), 42551 Velbert, Deutschland",
       "cancelled": false
     },
     {
@@ -3432,6 +3406,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-m3-spiel-645457",
+      "team": "3. Herren",
+      "team_key": "m3",
+      "own_team": true,
+      "type": "spiele",
+      "summary": "3. Herren Auswärts TV Witzhelden II",
+      "dtstart": "2026-12-31",
+      "dtend": "2027-01-01",
+      "all_day": true,
+      "location": "Witzhelden.Am Sportplatz, Am Sportplatz, 42799 Leichlingen, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-training-80326380",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -3650,6 +3637,19 @@
       "dtend": "2027-01-18T19:00:00+01:00",
       "all_day": false,
       "location": "Sportplatz Erbacher Berg (1. FC), Silberberger Weg 3, Innenstadt, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-watch-spiel-622804",
+      "team": "Gemerktes Spiel",
+      "team_key": "watch",
+      "own_team": false,
+      "type": "spiele",
+      "summary": "HSG Velbert/Heiligenhaus - LTV Wuppertal",
+      "dtstart": "2027-01-19T19:15:00+01:00",
+      "dtend": "2027-01-19T20:45:00+01:00",
+      "all_day": false,
+      "location": "Emka Sportzentrum Velbert, Metallstr. ( Zubringer A 44 Kreisverkehr ), 42551 Velbert, Deutschland",
       "cancelled": false
     },
     {
