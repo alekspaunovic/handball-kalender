@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:14:47.614767+00:00",
+  "generated": "2026-12-14T13:40:29.192212+00:00",
   "teams": [
     {
       "key": "m2",
@@ -3757,6 +3757,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-1-damen-spiel-392857",
+      "team": "1. Damen",
+      "team_key": "1-damen",
+      "own_team": false,
+      "type": "spiele",
+      "summary": "1. Damen Auswärts 1. FSV Mainz 05 II",
+      "dtstart": "2027-01-24T15:00:00+01:00",
+      "dtend": "2027-01-24T16:30:00+01:00",
+      "all_day": false,
+      "location": "Gymnasium Mz-Oberstadt, Hechtsheimer Straße 29, 55131 Mainz, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-mc-spiel-687075",
       "team": "C-Jugend",
       "team_key": "mc",
@@ -4287,19 +4300,6 @@
       "dtend": "2027-02-22T19:00:00+01:00",
       "all_day": false,
       "location": "Sportplatz Erbacher Berg (1. FC), Silberberger Weg 3, Innenstadt, 42489 Wülfrath, Deutschland",
-      "cancelled": false
-    },
-    {
-      "uid": "tbw-1-damen-spiel-392857",
-      "team": "1. Damen",
-      "team_key": "1-damen",
-      "own_team": false,
-      "type": "spiele",
-      "summary": "1. Damen Heim 1. FSV Mainz 05 II",
-      "dtstart": "2027-02-23T20:00:00+01:00",
-      "dtend": "2027-02-23T21:30:00+01:00",
-      "all_day": false,
-      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
     },
     {
