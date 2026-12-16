@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T13:48:25.604459+00:00",
+  "generated": "2026-12-16T08:26:37.312365+00:00",
   "teams": [
     {
       "key": "m2",
@@ -3177,12 +3177,12 @@
       "team_key": "m2",
       "own_team": true,
       "type": "training",
-      "summary": "Training 2. Herren",
+      "summary": "ABGESAGT Training 2. Herren",
       "dtstart": "2026-12-15T20:20:00+01:00",
       "dtend": "2026-12-15T22:00:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
+      "cancelled": true
     },
     {
       "uid": "tbw-mc-training-80326319",
@@ -3263,6 +3263,19 @@
       "cancelled": false
     },
     {
+      "uid": "tbw-1-herren-spiel-544793",
+      "team": "1. Herren",
+      "team_key": "1-herren",
+      "own_team": false,
+      "type": "spiele",
+      "summary": "1. Herren Auswärts SG Langenfeld II",
+      "dtstart": "2026-12-19T15:00:00+01:00",
+      "dtend": "2026-12-19T16:30:00+01:00",
+      "all_day": false,
+      "location": "Konrad-Adenauer-Gym Langenfeld Alt, Lindberghstrasse, 40764 Langenfeld, Deutschland",
+      "cancelled": false
+    },
+    {
       "uid": "tbw-m3-spiel-645463",
       "team": "3. Herren",
       "team_key": "m3",
@@ -3273,19 +3286,6 @@
       "dtend": "2026-12-19T17:30:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
-      "cancelled": false
-    },
-    {
-      "uid": "tbw-1-herren-spiel-544793",
-      "team": "1. Herren",
-      "team_key": "1-herren",
-      "own_team": false,
-      "type": "spiele",
-      "summary": "1. Herren Auswärts SG Langenfeld II",
-      "dtstart": "2026-12-19T17:00:00+01:00",
-      "dtend": "2026-12-19T18:30:00+01:00",
-      "all_day": false,
-      "location": "Konrad-Adenauer-Gym Langenfeld Alt, Lindberghstrasse, 40764 Langenfeld, Deutschland",
       "cancelled": false
     },
     {
