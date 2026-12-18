@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:25:35.661029+00:00",
+  "generated": "2026-12-18T21:48:20.044963+00:00",
   "teams": [
     {
       "key": "m2",
@@ -3237,19 +3237,6 @@
       "cancelled": false
     },
     {
-      "uid": "tbw-mc-spiel-687066",
-      "team": "C-Jugend",
-      "team_key": "mc",
-      "own_team": true,
-      "type": "spiele",
-      "summary": "C-Jugend Auswärts Kettwiger SV 70/86",
-      "dtstart": "2026-12-19T12:30:00+01:00",
-      "dtend": "2026-12-19T13:45:00+01:00",
-      "all_day": false,
-      "location": "Klapperstr., Dellmannsweg 14, 45277 Essen, Deutschland",
-      "cancelled": false
-    },
-    {
       "uid": "tbw-a-jugend-spiel-563669",
       "team": "A-Jugend",
       "team_key": "a-jugend",
@@ -3908,6 +3895,19 @@
       "summary": "Training C-Jugend",
       "dtstart": "2027-01-27T17:45:00+01:00",
       "dtend": "2027-01-27T19:00:00+01:00",
+      "all_day": false,
+      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "cancelled": false
+    },
+    {
+      "uid": "tbw-mc-spiel-687066",
+      "team": "C-Jugend",
+      "team_key": "mc",
+      "own_team": true,
+      "type": "spiele",
+      "summary": "C-Jugend Heim Kettwiger SV 70/86",
+      "dtstart": "2027-01-27T18:00:00+01:00",
+      "dtend": "2027-01-27T19:15:00+01:00",
       "all_day": false,
       "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
       "cancelled": false
@@ -4945,11 +4945,11 @@
       "team_key": "mc",
       "own_team": true,
       "type": "spiele",
-      "summary": "C-Jugend Heim Kettwiger SV 70/86",
+      "summary": "C-Jugend Auswärts Kettwiger SV 70/86",
       "dtstart": "2027-03-14T11:45:00+01:00",
       "dtend": "2027-03-14T13:00:00+01:00",
       "all_day": false,
-      "location": "Sporthalle Fliethe, Fortunastraße 30, 42489 Wülfrath, Deutschland",
+      "location": "Klapperstr., Dellmannsweg 14, 45277 Essen, Deutschland",
       "cancelled": false
     },
     {
